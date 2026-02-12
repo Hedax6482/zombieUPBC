@@ -1,0 +1,252 @@
+/* --- Estilos Generales --- */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 20px;
+}
+
+button{
+    cursor: pointer;
+    border-color: transparent;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+/* --- Layout Principal (Grid de 3 columnas) --- */
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* 3 columnas iguales */
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Estilos Comunes de Paneles --- */
+.panel {
+    background-color: #fcf6d6; /* Color beige de fondo */
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* --- COLUMNA 1: Registro --- */
+.panel-header h2 {
+    background-color: #d1dfc5;
+    margin: 0;
+    padding: 10px;
+    border-bottom: 3px solid #fff;
+    font-size: 1.5rem;
+}
+
+.table-container {
+    min-height: 200px;
+    background-color: #efebb6;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+    font-size: 1.2rem;
+}
+
+td {
+    padding: 8px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+/* Formulario */
+.form-section {
+    background-color: #d1dfc5;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.form-header {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 95%;
+    padding: 8px;
+    margin-bottom: 5px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.buttons-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.btn {
+    border: none;
+    padding: 10px 5px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+.btn-green { background-color: #8affbf; }
+.btn-red { background-color: #ff9b9b; }
+.btn-grey { background-color: #7a7a7a; color: white; }
+
+/* --- COLUMNA 2: Stats --- */
+.stat-card {
+    background-color: #efebb6;
+    margin-bottom: 0; /* Cambiamos 20px por 0 ya que el Flexbox manejará el espacio */
+    padding-bottom: 20px;
+    text-align: center;
+    flex: 1; /* Esto obliga a las 3 tarjetas a crecer equitativamente */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centra el contenido internamente */
+    border-radius: 5px;
+}
+
+.stats-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Distribuye el espacio entre las tarjetas */
+    gap: 20px; /* Asegura que haya separación mínima */
+    background-color: transparent; /* Opcional, para que luzca como la derecha */
+}
+
+.stat-header {
+    background-color: #768e66; /* Verde oscuro */
+    color: black;
+    padding: 5px;
+    text-align: left;
+    padding-left: 10px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+}
+
+.progress-bg {
+    background-color: #e0e0e0;
+    height: 20px;
+    width: 90%;
+    margin: 10px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+}
+
+.progress-bar.orange { background-color: #d99e4b; }
+.progress-bar.blue { background-color: #6bcfe8; }
+.progress-bar.brown { background-color: #a06b2c; }
+
+.percentage {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* --- COLUMNA 3: Acciones --- */
+.actions-panel {
+    background-color: transparent; /* Transparente en la derecha */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.action-card {
+    background-color: #fcf6d6;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.action-card h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.action-card .icon {
+    font-size: 4rem;
+    margin-top: 10px;
+}
+
+/* Responsividad para móviles */
+@media (max-width: 768px) {
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.status-selection-wrapper {
+    margin: 10px 0;
+    text-align: left;
+}
+
+.status-selection-wrapper label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.status-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-status {
+    flex: 1;
+    padding: 8px;
+    border: 2px solid #ccc;
+    background: #f9f9f9;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+/* Estado cuando el botón está seleccionado */
+.btn-status.active[data-value="Sano"] {
+    background-color: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+}
+
+.btn-status.active[data-value="Infectado"] {
+    background-color: #fff3cd;
+    border-color: #ffc107;
+    color: #856404;
+}
+
+.btn-status:hover {
+    background-color: #e2e2e2;
+}

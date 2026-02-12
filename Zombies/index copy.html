@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Supervivencia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-container">
+        
+        <section class="panel registro-panel">
+            <div class="panel-header">
+                <h2>Registro de Personas</h2>
+            </div>
+            
+            <div class="table-container">
+                <table id="lista-personas">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Oficio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="placeholder">Nombre y Apellido</td>
+                            <td class="placeholder">Oficio</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="form-section">
+                <div class="form-header">Registrar Nuevo Superviviente</div>
+                <input type="text" id="input-nombre" placeholder="Nombre y Apellido">
+                <input type="text" id="input-oficio" placeholder="Oficio">
+                
+                <div class="buttons-container">
+                    <button id="btn-confirmar" class="btn btn-green">
+                        Confirmar Registro <span>✔️</span>
+                    </button>
+                    <button id="btn-cancelar" class="btn btn-red">
+                        Cancelar Registro <span>❌</span>
+                    </button>
+                    <button id="btn-borrar" class="btn btn-grey">
+                        Borrar Superviviente <span>🗑️</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel stats-panel">
+            <div class="stat-card">
+                <div class="stat-header">Zombies 🧟</div>
+                <div class="progress-bg">
+                    <div class="progress-bar orange" style="width: 50%;"></div>
+                </div>
+                <div class="percentage">50%</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header">Agua 💧</div>
+                <div class="progress-bg">
+                    <div class="progress-bar blue" style="width: 90%;"></div>
+                </div>
+                <div class="percentage">90%</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header">Comida 🍗</div>
+                <div class="progress-bg">
+                    <div class="progress-bar brown" style="width: 80%;"></div>
+                </div>
+                <div class="percentage">80%</div>
+            </div>
+        </section>
+
+        <section class="panel actions-panel">
+            <div class="action-card">
+                <h3>Alarma</h3>
+                <div class="icon">🚨</div>
+            </div>
+            <button class="action-card">
+                <h3>Primeros Auxilios</h3>
+                <div class="icon">💊</div>
+            </button>
+            <button class="action-card">
+                <h3>Bitacora</h3>
+                <div class="icon">✏️</div>
+            </button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
